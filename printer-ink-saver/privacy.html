@@ -32,14 +32,17 @@
 
         <h2>Google Drive sync (optional)</h2>
         <p>
-            If you choose to connect Google Drive, the app copies the ink history described above to the
-            <strong>hidden application data folder</strong> in <em>your own</em> Google Drive, so your other PCs
-            running the app can read it. Specifically:
+            If you choose to connect Google Drive, the app copies the ink history described above to a
+            <strong>"Printer Ink Saver" folder</strong> it creates in <em>your own</em> Google Drive, so your other
+            PCs running the app can read it. You can move that folder anywhere in your Drive. Specifically:
         </p>
         <ul>
-            <li>The app requests only the <code>drive.appdata</code> permission. It can read and write only the
-                files it creates in its own hidden folder. It cannot see, open or change any other file in your
-                Google Drive.</li>
+            <li>The app requests the <code>drive.file</code> permission, which lets it read and write only the
+                folder and files it created itself. It cannot see, open or change any other file in your Google
+                Drive.</li>
+            <li>It also requests the <code>drive.appdata</code> permission, used only to move history that earlier
+                versions kept in Drive's hidden app-data folder into the visible folder, and then delete those
+                hidden copies.</li>
             <li>The data goes directly between your PC and Google. It never passes through or is stored by the
                 developer.</li>
             <li>Your Google sign-in token is stored on your PC, encrypted with Windows data protection for your
@@ -58,8 +61,7 @@
             <li>Click <strong>Disconnect</strong> in the app's Settings to stop syncing and sign out on that PC.</li>
             <li>Remove the app's access to your Google account at
                 <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener noreferrer">myaccount.google.com/connections</a>.
-                You can delete the app's hidden Drive data from Google Drive's
-                <em>Settings &gt; Manage apps</em> page (Options &gt; Delete hidden app data).</li>
+                Delete the "Printer Ink Saver" folder in Google Drive to remove the synced history.</li>
             <li>Delete the <code>%APPDATA%\PrinterInkSaver</code> folder to remove everything stored on a PC.</li>
         </ul>
 
