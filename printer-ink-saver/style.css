@@ -1,0 +1,83 @@
+/* Printer Ink Saver pages: same look as the phinneas.com homepage. */
+:root {
+    --color-primary-rgb: 31, 59, 77; /* #1F3B4D */
+    --color-text: rgb(var(--color-primary-rgb));
+    --color-panel-bg-aliceblue: rgb(240, 248, 255, 0.275);
+    --color-panel-border: rgba(var(--color-primary-rgb), 0.25);
+    --color-panel-shadow: rgba(var(--color-primary-rgb), 0.18);
+}
+
+html, body {
+    margin: 0;
+}
+
+body {
+    background-image: url("../images/background/leaves-background.desktop.png");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    color: var(--color-text);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+main.panel {
+    max-width: 760px;
+    margin: 40px 20px;
+    padding: 30px 50px;
+    background-color: var(--color-panel-bg-aliceblue);
+    border: 1px solid var(--color-panel-border);
+    border-radius: 10px;
+    box-shadow: 0 4px 22px var(--color-panel-shadow);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    font-size: 13pt;
+    line-height: 1.6;
+}
+
+h1 {
+    margin-top: 0;
+    font-size: 24pt;
+}
+
+h2 {
+    font-size: 15pt;
+    margin-top: 1.6em;
+}
+
+a {
+    color: var(--color-text);
+}
+
+nav {
+    margin-top: 2em;
+    font-size: 11pt;
+}
+
+    nav a + a::before {
+        content: "\00b7";
+        display: inline-block;
+        margin: 0 0.6em;
+        text-decoration: none;
+    }
+
+.updated {
+    font-size: 11pt;
+    opacity: 0.8;
+}
+
+@media (max-width: 700px) {
+    body {
+        background-image: url("../images/background/leaves-background.phone.jpg");
+        background-attachment: scroll;
+    }
+
+    main.panel {
+        margin: 17px;
+        padding: 25px 18px;
+        font-size: 11pt;
+    }
+}

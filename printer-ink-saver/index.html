@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Printer Ink Saver</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A small Windows tray app that keeps a seldom-used inkjet printer's nozzles from drying out.">
+    <link rel="icon" href="../favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="panel">
+        <h1>Printer Ink Saver</h1>
+
+        <p>
+            A small Windows tray app for a seldom-used inkjet printer. It prints a tiny maintenance page on a
+            schedule you choose (daily, weekly or monthly) so the print-head nozzles don't dry out and clog.
+        </p>
+
+        <h2>What it does</h2>
+        <ul>
+            <li>Prints a minimal-ink page: one narrow block per ink, enough to fire every nozzle.</li>
+            <li>Starts with Windows and catches up once if the PC was off when a print was due.</li>
+            <li>Reads each cartridge's install date and ink level from the printer on your local network,
+                and warns when one runs low.</li>
+            <li>Keeps a history of ink levels and charts how many days each 10% of a cartridge lasts.</li>
+            <li>Optionally syncs that history between your own PCs through a hidden app folder in your Google Drive.</li>
+        </ul>
+
+        <p>
+            It's a personal project for my own printer, not a commercial product. It isn't affiliated with
+            or endorsed by HP or Google.
+        </p>
+
+        <nav>
+            <a href="privacy.html">Privacy policy</a>
+            <a href="terms.html">Terms of service</a>
+            <a href="../">phinneas.com</a>
+        </nav>
+    </main>
+</body>
+</html>
