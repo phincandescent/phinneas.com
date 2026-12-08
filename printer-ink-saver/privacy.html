@@ -22,20 +22,23 @@
         <ul>
             <li><strong>From your printer</strong> (over your local network): each ink cartridge's install date,
                 ink level, level status and serial number, and the printer's name.</li>
-            <li><strong>From your PC</strong>: the computer's name, used to name its history file so several PCs
+            <li><strong>From your PC</strong>: the computer's name, used to name its files so several PCs
                 can be told apart.</li>
             <li><strong>Your settings</strong>: printer choice, print schedule and display options.</li>
+            <li><strong>An activity log</strong>: when pages were printed, ink readings recorded, and any errors.</li>
         </ul>
         <p>
             All of this is stored only on your PC, in your Windows user profile
-            (<code>%APPDATA%\PrinterInkSaver</code>).
+            (<code>%APPDATA%\PrinterInkSaver</code>), unless you turn on Google Drive sync (below).
         </p>
 
         <h2>Google Drive sync (optional)</h2>
         <p>
-            If you choose to connect Google Drive, the app copies the ink history described above to a
-            <strong>"Printer Ink Saver" folder</strong> it creates in <em>your own</em> Google Drive, so your other
-            PCs running the app can read it. You can move that folder anywhere in your Drive. Specifically:
+            If you choose to connect Google Drive, the app copies the ink history, the shared settings (print
+            schedule, color option, and which PC last printed and when), the latest ink reading and each PC's
+            activity log to a <strong>"Printer Ink Saver" folder</strong> it creates in <em>your own</em> Google
+            Drive, so your other PCs running the app can use them. Your Google sign-in is never uploaded.
+            You can move that folder anywhere in your Drive. Specifically:
         </p>
         <ul>
             <li>The app requests the <code>drive.file</code> permission, which lets it read and write only the
