@@ -1,0 +1,3 @@
+# GitHub Pages (Jekyll) settings. Repository notes that shouldn't be published as web pages:
+exclude:
+  - printer-ink-saver/README.md
